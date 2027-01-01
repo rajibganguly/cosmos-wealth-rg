@@ -74,7 +74,7 @@ function Footer() {
             <p class="display-10 text-dark">Disclaimer | Terms of Use | Privacy Policy</p>
           </div>
           <p className="text-center">
-            <span className="px-2">All rights reserved © 2026 cosmic-wealth by w3earth</span><br />
+            <span className="px-2">All rights reserved © 2027 cosmic-wealth by w3earth</span><br />
             <a
               data-type="link"
               data-id="https://rajibganguly.github.io/cosmos-wealth"
